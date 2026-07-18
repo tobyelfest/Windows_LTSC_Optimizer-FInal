@@ -1,0 +1,11 @@
+# Runtime artifacts may contain inventory, startup, service, or registry information.
+Backups/*
+!Backups/.gitkeep
+Logs/*
+!Logs/.gitkeep
+Exports/*
+!Exports/.gitkeep
+
+# PowerShell user state
+*.clixml
+*.ps1xml

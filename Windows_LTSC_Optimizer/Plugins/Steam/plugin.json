@@ -1,0 +1,9 @@
+{
+  "Id": "steam",
+  "DisplayName": "Steam assessment",
+  "Version": "1.0.0",
+  "Enabled": true,
+  "EntryScript": "Plugin.ps1",
+  "EntryPoint": "Invoke-WOSteamPlugin",
+  "SupportedProfiles": ["Gaming"]
+}

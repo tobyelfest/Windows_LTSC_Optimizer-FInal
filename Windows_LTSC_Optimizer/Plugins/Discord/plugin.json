@@ -1,0 +1,9 @@
+{
+  "Id": "discord",
+  "DisplayName": "Discord assessment",
+  "Version": "1.0.0",
+  "Enabled": true,
+  "EntryScript": "Plugin.ps1",
+  "EntryPoint": "Invoke-WODiscordPlugin",
+  "SupportedProfiles": ["Gaming", "Streaming"]
+}

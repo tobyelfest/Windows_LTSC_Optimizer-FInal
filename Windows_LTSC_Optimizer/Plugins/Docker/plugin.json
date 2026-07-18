@@ -1,0 +1,9 @@
+{
+  "Id": "docker",
+  "DisplayName": "Docker Desktop assessment",
+  "Version": "1.0.0",
+  "Enabled": true,
+  "EntryScript": "Plugin.ps1",
+  "EntryPoint": "Invoke-WODockerPlugin",
+  "SupportedProfiles": ["Development"]
+}

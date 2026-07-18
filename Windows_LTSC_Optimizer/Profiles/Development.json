@@ -1,0 +1,5 @@
+{
+  "Profile": "Development",
+  "Description": "Development-safe profile. Docker, Hyper-V, WSL, MySQL, and developer tooling are not disabled.",
+  "Options": { "DisableGameDVR": false, "PrivacyPolicies": true, "TelemetryPolicy": true, "DeferThirdPartyUpdaters": false, "DisableBluetooth": false, "DisablePrinting": false, "RunReTrim": false, "EnsureTrim": true, "EnableFastStartup": false, "PowerPlan": "Balanced" }
+}

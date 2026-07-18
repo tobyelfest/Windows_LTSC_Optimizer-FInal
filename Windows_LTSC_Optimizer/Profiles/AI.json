@@ -1,0 +1,5 @@
+{
+  "Profile": "AI",
+  "Description": "Local AI-friendly profile. Leaves Ollama, Docker/WSL, GPU drivers, and memory management untouched.",
+  "Options": { "DisableGameDVR": false, "PrivacyPolicies": true, "TelemetryPolicy": true, "DeferThirdPartyUpdaters": false, "DisableBluetooth": false, "DisablePrinting": false, "RunReTrim": false, "EnsureTrim": true, "EnableFastStartup": false, "PowerPlan": "HighPerformance" }
+}

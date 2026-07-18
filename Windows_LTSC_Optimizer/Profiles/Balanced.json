@@ -1,0 +1,5 @@
+{
+  "Profile": "Balanced",
+  "Description": "Stable daily-use baseline. Leaves optional app updaters and device services intact.",
+  "Options": { "DisableGameDVR": true, "PrivacyPolicies": true, "TelemetryPolicy": true, "DeferThirdPartyUpdaters": false, "DisableBluetooth": false, "DisablePrinting": false, "RunReTrim": false, "EnsureTrim": true, "EnableFastStartup": false, "PowerPlan": "Balanced" }
+}

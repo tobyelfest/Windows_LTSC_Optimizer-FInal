@@ -1,0 +1,9 @@
+{
+  "Id": "ollama",
+  "DisplayName": "Ollama assessment",
+  "Version": "1.0.0",
+  "Enabled": true,
+  "EntryScript": "Plugin.ps1",
+  "EntryPoint": "Invoke-WOOllamaPlugin",
+  "SupportedProfiles": ["AI"]
+}

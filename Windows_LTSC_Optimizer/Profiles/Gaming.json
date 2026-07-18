@@ -1,0 +1,5 @@
+{
+  "Profile": "Gaming",
+  "Description": "Low-overhead gaming profile; preserves Windows security, networking, audio, and device services.",
+  "Options": { "DisableGameDVR": true, "PrivacyPolicies": true, "TelemetryPolicy": true, "DeferThirdPartyUpdaters": false, "DisableBluetooth": false, "DisablePrinting": false, "RunReTrim": false, "EnsureTrim": true, "EnableFastStartup": false, "PowerPlan": "HighPerformance" }
+}

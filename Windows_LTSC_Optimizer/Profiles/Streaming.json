@@ -1,0 +1,5 @@
+{
+  "Profile": "Streaming",
+  "Description": "Streaming-friendly profile that retains audio, GPU, networking, and capture dependencies.",
+  "Options": { "DisableGameDVR": true, "PrivacyPolicies": true, "TelemetryPolicy": true, "DeferThirdPartyUpdaters": false, "DisableBluetooth": false, "DisablePrinting": false, "RunReTrim": false, "EnsureTrim": true, "EnableFastStartup": false, "PowerPlan": "HighPerformance" }
+}
